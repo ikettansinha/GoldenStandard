@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GoldenStandard.Application\GoldenStandard.Application.csproj" />
+    <ProjectReference Include="..\GoldenStandard.Infrastructure\GoldenStandard.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
